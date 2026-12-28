@@ -1,0 +1,15 @@
+{
+  "name": "ozon-or-wildberries",
+  "description": "Сравнение товаров с Ozon и Wildberries",
+  "owner": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "plugins": [
+    {
+      "name": "ozon-or-wildberries",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

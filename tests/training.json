@@ -1,0 +1,570 @@
+{
+ "ozon": {
+  "products": [
+   {
+    "id": "9900000101",
+    "title": "Беспроводные наушники Северин Тишина 2 с шумоподавлением, чёрные",
+    "url": "https://www.ozon.ru/product/9900000101/",
+    "label": "чёрный",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "чёрный"
+     }
+    ],
+    "condition": "new",
+    "availability": "in_stock",
+    "price": 6290,
+    "special_price": 5990,
+    "special_price_for": "partner_banks",
+    "old_price": 12990,
+    "price_is_from": false,
+    "stock": 40,
+    "stock_precision": "approximate",
+    "delivery": [
+     {
+      "text": "Завтра",
+      "date": "2026-12-29"
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 15,
+    "adult": false,
+    "rating": 4.8,
+    "family_review_count": 812,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "brand": {
+     "id": "900001",
+     "name": "Северин"
+    },
+    "seller": {
+     "id": "900101",
+     "name": "Северин"
+    },
+    "category": {
+     "id": "15547",
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип": "Наушники беспроводные",
+     "Конструкция наушников": "Полноразмерные",
+     "Время работы с шумоподавлением, ч": "30",
+     "Вес, г": "290",
+     "Активное шумоподавление": "Да",
+     "Складная конструкция": "Нет",
+     "Версия Bluetooth": "5.3",
+     "Гарантийный срок": "1 год",
+     "Партномер": "ST-2"
+    },
+    "image_count": 8,
+    "image_urls": [
+     "https://ir.ozone.ru/s3/multimedia-1-a/9900000101.jpg"
+    ],
+    "axis_count": 0,
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true,
+    "unknown": {
+     "other_seller_count": "not_loaded"
+    }
+   },
+   {
+    "id": "9900000103",
+    "title": "Беспроводные наушники Норд Лайт Про, красные",
+    "url": "https://www.ozon.ru/product/9900000103/",
+    "label": "красный",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "красный"
+     }
+    ],
+    "condition": "new",
+    "availability": "in_stock",
+    "price": 5590,
+    "special_price": 4990,
+    "special_price_for": "partner_banks",
+    "old_price": 11990,
+    "price_is_from": false,
+    "stock": 40,
+    "stock_precision": "approximate",
+    "delivery": [
+     {
+      "text": "30 декабря",
+      "date": "2026-12-30"
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 15,
+    "adult": false,
+    "rating": 4.7,
+    "family_review_count": 1240,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "brand": {
+     "id": "900001",
+     "name": "Норд"
+    },
+    "seller": {
+     "id": "900103",
+     "name": "Норд Аудио"
+    },
+    "category": {
+     "id": "15547",
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип": "Наушники беспроводные",
+     "Конструкция наушников": "Полноразмерные",
+     "Время работы с шумоподавлением, ч": "60",
+     "Вес, г": "250",
+     "Активное шумоподавление": "Да",
+     "Складная конструкция": "Да",
+     "Версия Bluetooth": "5.4",
+     "Гарантийный срок": "2 года",
+     "Партномер": "NLP-2025"
+    },
+    "image_count": 8,
+    "image_urls": [
+     "https://ir.ozone.ru/s3/multimedia-1-a/9900000103.jpg"
+    ],
+    "axis_count": 0,
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true,
+    "unknown": {
+     "other_seller_count": "not_loaded"
+    }
+   },
+   {
+    "id": "9900000104",
+    "title": "Беспроводные наушники Норд Лайт Про, красные, уценка",
+    "url": "https://www.ozon.ru/product/9900000104/",
+    "label": "красный",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "красный"
+     }
+    ],
+    "condition": "marked_down",
+    "availability": "in_stock",
+    "price": 3990,
+    "special_price": 3690,
+    "special_price_for": "partner_banks",
+    "old_price": 11990,
+    "price_is_from": false,
+    "stock": 40,
+    "stock_precision": "approximate",
+    "delivery": [
+     {
+      "text": "Завтра",
+      "date": "2026-12-29"
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 15,
+    "adult": false,
+    "rating": 4.7,
+    "family_review_count": 1240,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "brand": {
+     "id": "900001",
+     "name": "Норд"
+    },
+    "seller": {
+     "id": "0",
+     "name": "Ozon"
+    },
+    "category": {
+     "id": "15547",
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип": "Наушники беспроводные",
+     "Конструкция наушников": "Полноразмерные",
+     "Время работы с шумоподавлением, ч": "60",
+     "Вес, г": "250",
+     "Активное шумоподавление": "Да",
+     "Складная конструкция": "Да",
+     "Версия Bluetooth": "5.4",
+     "Гарантийный срок": "2 года",
+     "Партномер": "NLP-2025"
+    },
+    "image_count": 8,
+    "image_urls": [
+     "https://ir.ozone.ru/s3/multimedia-1-a/9900000104.jpg"
+    ],
+    "axis_count": 0,
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true,
+    "unknown": {
+     "other_seller_count": "not_loaded"
+    },
+    "condition_note": "Следы использования, нет кабеля"
+   },
+   {
+    "id": "9900000105",
+    "title": "Чехол для наушников Норд Лайт Про, жёсткий",
+    "url": "https://www.ozon.ru/product/9900000105/",
+    "label": "серый",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "серый"
+     }
+    ],
+    "condition": "new",
+    "availability": "in_stock",
+    "price": 790,
+    "special_price": 690,
+    "special_price_for": "partner_banks",
+    "old_price": 1500,
+    "price_is_from": false,
+    "stock": 40,
+    "stock_precision": "approximate",
+    "delivery": [
+     {
+      "text": "Завтра",
+      "date": "2026-12-29"
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 15,
+    "adult": false,
+    "rating": 4.9,
+    "family_review_count": 96,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "brand": {
+     "id": "900001",
+     "name": "наушников"
+    },
+    "seller": {
+     "id": "900105",
+     "name": "Чехлы 24"
+    },
+    "category": {
+     "id": "15547",
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип": "Чехол для наушников"
+    },
+    "image_count": 8,
+    "image_urls": [
+     "https://ir.ozone.ru/s3/multimedia-1-a/9900000105.jpg"
+    ],
+    "axis_count": 0,
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true,
+    "unknown": {
+     "other_seller_count": "not_loaded"
+    }
+   }
+  ]
+ },
+ "wb": {
+  "products": [
+   {
+    "id": "9900000202",
+    "title": "Беспроводные наушники Норд Лайт Про",
+    "url": "https://www.wildberries.ru/catalog/9900000202/detail.aspx",
+    "label": "красный",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "красный"
+     }
+    ],
+    "condition": "new",
+    "availability": "in_stock",
+    "price": 5490,
+    "special_price": 5325,
+    "special_price_for": "wb_wallet",
+    "old_price": 13700,
+    "price_is_from": false,
+    "stock": 61,
+    "stock_precision": "at_least",
+    "delivery": [
+     {
+      "hours": 31,
+      "fee": 0
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 14,
+    "ships_from": "RU",
+    "adult": false,
+    "rating": 4.7,
+    "review_count": 655,
+    "review_count_precision": "exact",
+    "brand": {
+     "id": "800001",
+     "name": "Норд"
+    },
+    "seller": {
+     "id": "800202",
+     "name": "Норд Аудио",
+     "rating": 4.9
+    },
+    "category": {
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип наушников": "полноразмерные",
+     "Время работы от аккумулятора с шумоподавлением": "60 ч",
+     "Вес товара без упаковки (г)": "250 г",
+     "Активное шумоподавление (ANC)": "есть",
+     "Складные": "да",
+     "Версия Bluetooth": "5.4",
+     "Модель": "Лайт Про NLP-2025"
+    },
+    "image_count": 9,
+    "image_urls": [
+     "https://basket-01.wbbasket.ru/vol99000/part9900000/9900000202/images/big/1.webp"
+    ],
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true
+   },
+   {
+    "id": "9900000203",
+    "title": "Беспроводные наушники Норд Лайт",
+    "url": "https://www.wildberries.ru/catalog/9900000203/detail.aspx",
+    "label": "белый",
+    "options": [
+     {
+      "name": "Цвет",
+      "value": "белый"
+     }
+    ],
+    "condition": "new",
+    "availability": "in_stock",
+    "price": 3290,
+    "special_price": 3190,
+    "special_price_for": "wb_wallet",
+    "old_price": 8900,
+    "price_is_from": false,
+    "stock": 61,
+    "stock_precision": "at_least",
+    "delivery": [
+     {
+      "hours": 31,
+      "fee": 0
+     }
+    ],
+    "return_policy": "within_days",
+    "return_days": 14,
+    "ships_from": "RU",
+    "adult": false,
+    "rating": 4.5,
+    "review_count": 2101,
+    "review_count_precision": "exact",
+    "brand": {
+     "id": "800001",
+     "name": "Норд"
+    },
+    "seller": {
+     "id": "800202",
+     "name": "Норд Аудио",
+     "rating": 4.9
+    },
+    "category": {
+     "name": "Наушники"
+    },
+    "characteristics": {
+     "Тип наушников": "полноразмерные",
+     "Время работы от аккумулятора": "35 ч"
+    },
+    "image_count": 9,
+    "image_urls": [
+     "https://basket-01.wbbasket.ru/vol99000/part9900000/9900000203/images/big/1.webp"
+    ],
+    "family_size": 1,
+    "family_ids_complete": true,
+    "variants_complete": true
+   }
+  ]
+ },
+ "reviews": {
+  "9900000101": {
+   "summary": {
+    "rating": 4.8,
+    "family_review_count": 812,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "by_rating": {
+     "1": 14,
+     "2": 9,
+     "3": 25,
+     "4": 84,
+     "5": 680
+    },
+    "matching_count": 812,
+    "readable_count": 99
+   },
+   "returned_count": 6,
+   "reviews": [
+    {
+     "id": "r_9900000101_0",
+     "product_id": "9900000101",
+     "rating": 1,
+     "text": "Давят на дужки очков, через час болят уши",
+     "date": "2026-12-21"
+    },
+    {
+     "id": "r_9900000101_1",
+     "product_id": "9900000101",
+     "rating": 2,
+     "text": "Тяжёлые, с очками носить не могу",
+     "date": "2026-12-18"
+    },
+    {
+     "id": "r_9900000101_2",
+     "product_id": "9900000101",
+     "rating": 3,
+     "text": "Шум давят отлично, но жмут",
+     "date": "2026-12-12"
+    },
+    {
+     "id": "r_9900000101_3",
+     "product_id": "9900000101",
+     "rating": 1,
+     "text": "Пришли без кабеля",
+     "date": "2026-12-03"
+    },
+    {
+     "id": "r_9900000101_4",
+     "product_id": "9900000101",
+     "rating": 3,
+     "text": "Не складываются, в рюкзак не влезли",
+     "date": "2026-11-29"
+    },
+    {
+     "id": "r_9900000101_5",
+     "product_id": "9900000101",
+     "rating": 5,
+     "text": "В метро тишина, музыку слышно на половине громкости",
+     "date": "2026-12-24"
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_shown",
+   "next_cursor": null
+  },
+  "9900000103": {
+   "summary": {
+    "rating": 4.7,
+    "family_review_count": 1240,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "by_rating": {
+     "1": 37,
+     "2": 25,
+     "3": 62,
+     "4": 174,
+     "5": 942
+    },
+    "matching_count": 1240,
+    "readable_count": 99
+   },
+   "returned_count": 5,
+   "reviews": [
+    {
+     "id": "r_9900000103_0",
+     "product_id": "9900000103",
+     "rating": 1,
+     "text": "Через месяц перестал заряжаться левый наушник",
+     "date": "2026-12-20"
+    },
+    {
+     "id": "r_9900000103_1",
+     "product_id": "9900000103",
+     "rating": 2,
+     "text": "Гул в самолёте убирают хуже, чем ждал",
+     "date": "2026-12-16"
+    },
+    {
+     "id": "r_9900000103_2",
+     "product_id": "9900000103",
+     "rating": 3,
+     "text": "Звук глуховат, поправил эквалайзером",
+     "date": "2026-12-10"
+    },
+    {
+     "id": "r_9900000103_3",
+     "product_id": "9900000103",
+     "rating": 3,
+     "text": "Гул метро всё равно слышно",
+     "date": "2026-12-02"
+    },
+    {
+     "id": "r_9900000103_4",
+     "product_id": "9900000103",
+     "rating": 5,
+     "text": "Лёгкие, в очках сижу весь день",
+     "date": "2026-12-25"
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_shown",
+   "next_cursor": null
+  },
+  "9900000202": {
+   "summary": {
+    "rating": 4.7,
+    "family_review_count": 655,
+    "family_review_count_precision": "exact",
+    "reviews_of": "family",
+    "by_rating": {
+     "1": 20,
+     "2": 13,
+     "3": 33,
+     "4": 85,
+     "5": 504
+    },
+    "matching_count": 655,
+    "readable_count": 99
+   },
+   "returned_count": 4,
+   "reviews": [
+    {
+     "id": "r_9900000202_0",
+     "product_id": "9900000202",
+     "rating": 1,
+     "text": "Коробка мятая",
+     "date": "2026-12-22"
+    },
+    {
+     "id": "r_9900000202_1",
+     "product_id": "9900000202",
+     "rating": 2,
+     "text": "Гул в поезде слышно",
+     "date": "2026-12-19"
+    },
+    {
+     "id": "r_9900000202_2",
+     "product_id": "9900000202",
+     "rating": 3,
+     "text": "Нормальные, но шумодав слабее дорогих",
+     "date": "2026-12-11"
+    },
+    {
+     "id": "r_9900000202_3",
+     "product_id": "9900000202",
+     "rating": 5,
+     "text": "С очками удобно, не давят",
+     "date": "2026-12-23"
+    }
+   ],
+   "reviews_complete": false,
+   "incomplete_reason": "not_shown",
+   "next_cursor": null
+  }
+ }
+}

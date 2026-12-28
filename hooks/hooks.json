@@ -1,0 +1,18 @@
+{
+  "description": "Сохраняет ответы mpdata на этом компьютере, чтобы проверка страницы сверила с ними каждую цифру",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*[Mm]pdata.*__get_(products|prices|variants|reviews)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/save_answer.py"],
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

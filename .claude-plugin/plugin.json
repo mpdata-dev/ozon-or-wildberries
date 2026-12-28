@@ -1,0 +1,22 @@
+{
+  "name": "ozon-or-wildberries",
+  "displayName": "Что взять: Ozon или WB",
+  "version": "1.0.0",
+  "description": "Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять именно вам.",
+  "author": {
+    "name": "mpdata",
+    "url": "https://mpdata.dev"
+  },
+  "homepage": "https://github.com/mpdata-dev/ozon-or-wildberries",
+  "repository": "https://github.com/mpdata-dev/ozon-or-wildberries",
+  "license": "MIT",
+  "keywords": [
+    "ozon",
+    "wildberries",
+    "сравнение товаров",
+    "сравнение цен",
+    "покупки",
+    "shopping",
+    "comparison"
+  ]
+}
