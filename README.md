@@ -67,7 +67,7 @@
   <img src="docs/line-light.png" width="100%" alt="">
 </picture>
 
-Здесь один совет, без партнёрских ссылок и «успейте купить». Передумали? Напишите «батарея важнее цены», и Claude выберет заново.
+Без партнёрских ссылок и «успейте купить». Передумали? Напишите «батарея важнее цены», и Claude выберет заново.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/proof-phone-dark.png">
@@ -160,9 +160,7 @@ Claude Code запомнит ключ в своих настройках. Под
   <img src="docs/line-light.png" width="100%" alt="">
 </picture>
 
-1 000 кредитов в месяц бесплатно, без карты. Если прислать ссылку с Ozon и ссылку с Wildberries, сравнение стоит 6 кредитов. Если назвать одну модель, около 8, если две, до 16.
-
-Дата обновления видна в кабинете на странице «Оплата». Сам навык бесплатный, Claude оплачивается отдельно. Если нужно больше сравнений, есть [тарифы](https://mpdata.dev/pricing/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries).
+1 000 кредитов в месяц бесплатно, без карты. Дата обновления указана в кабинете на странице [«Оплата»](https://app.mpdata.dev/billing). Сам навык бесплатный, Claude оплачивается отдельно. Если нужно больше сравнений, есть [тарифы](https://mpdata.dev/pricing/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries).
 
 Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим. Ключ в сообщение не вставляйте.
 
