@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ozon-or-wildberries",
   "version": "1.0.0",
-  "description": "Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять именно вам.",
+  "description": "Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять",
   "author": {
     "name": "MPData",
     "url": "https://mpdata.dev"
