@@ -4,13 +4,7 @@ description: >-
   Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять.
   Для «что взять», «Ozon или WB», «сравни эти ссылки», «где выгоднее купить», «что лучше, X или Y».
 license: MIT
-allowed-tools:
-  - Read(//**/skills/ozon-or-wb/**)
-  - Edit(chto-vzyat/**)
-  - Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/render_page.py" *)
-  - Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/render_page.py *)
-  - mcp__plugin_ozon-or-wildberries_mpdata__*
-  - mcp__mpdata__*
+allowed-tools: Read(//**/skills/ozon-or-wb/**) Edit(chto-vzyat/**) Bash(python3 "${CLAUDE_SKILL_DIR}/scripts/render_page.py" *) Bash(python3 ${CLAUDE_SKILL_DIR}/scripts/render_page.py *) mcp__plugin_ozon-or-wildberries_mpdata__* mcp__mpdata__*
 ---
 
 # Что взять: Ozon или WB
