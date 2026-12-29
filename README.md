@@ -112,7 +112,7 @@ claude plugin install ozon-or-wildberries --marketplace mpdata-dev/ozon-or-wildb
 
 Наберите `/mcp`, выберите `mpdata`, нажмите «Authenticate» и войдите в браузере.
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Бесплатно 1 000 кредитов в месяц, карта не нужна.
+Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Бесплатно 1 000 кредитов в месяц, без карты.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/step-3-dark.png"><img src="docs/step-3-light.png" width="40" align="absmiddle" alt="3."></picture> Спросите, что взять
 
