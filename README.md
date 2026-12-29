@@ -112,7 +112,7 @@ claude plugin install ozon-or-wildberries --marketplace mpdata-dev/ozon-or-wildb
 
 Наберите `/mcp`, выберите `mpdata`, нажмите «Authenticate» и войдите в браузере.
 
-Данные даёт наш сервис [mpdata](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Бесплатно 1 000 кредитов в месяц, без карты.
+Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Бесплатно 1 000 кредитов в месяц, без карты.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/step-3-dark.png"><img src="docs/step-3-light.png" width="40" align="absmiddle" alt="3."></picture> Спросите, что взять
 
@@ -137,7 +137,7 @@ claude plugin install ozon-or-wildberries@ozon-or-wildberries
 <details>
 <summary><b>Подключить по ключу</b></summary>
 
-Возьмите ключ [в кабинете mpdata](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
+Возьмите ключ [в кабинете MPData](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
 
 ```bash
 read -rs MPDATA_API_KEY
@@ -193,18 +193,18 @@ Claude Code запомнит ключ в своих настройках. Под
 <summary><b>Как устроен и как проверить</b></summary>
 
 ```
-вопрос → товары, пожелания, карты → mpdata: карточки, цены, отзывы → строки → совет
+вопрос → товары, пожелания, карты → MPData: карточки, цены, отзывы → строки → совет
                                                                                 │
 страница ← render_page.py ← validate_compare.py ← данные сравнения в JSON ←─────┘
                                     ↑
-              ответы mpdata, их сохранил hooks/save_answer.py
+              ответы MPData, их сохранил hooks/save_answer.py
 ```
 
 ```
 skills/ozon-or-wb/
 ├── SKILL.md                      порядок работы и настройки
 ├── references/research.md        что читать, ловушки цены, строки, как выбирать
-├── scripts/validate_compare.py   сверяет данные с ответами mpdata
+├── scripts/validate_compare.py   сверяет данные с ответами MPData
 ├── scripts/answers.py            читает сохранённые ответы
 ├── scripts/comparison.py         цены и победители строк
 ├── scripts/photos.py             скачивает фото с адресов Ozon и WB
@@ -212,7 +212,7 @@ skills/ozon-or-wb/
 ├── assets/                       шаблон, вид страницы page.css, шрифты и их лицензии
 ├── examples/naushniki.html       готовая страница на выдуманных данных
 └── evals/                        сценарии проверки и пример данных
-hooks/                            сохраняет ответы mpdata на вашем компьютере
+hooks/                            сохраняет ответы MPData на вашем компьютере
 tests/                            тесты и учебный сервер с выдуманными товарами
 ```
 

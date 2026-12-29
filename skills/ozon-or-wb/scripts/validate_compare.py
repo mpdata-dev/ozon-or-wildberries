@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Проверяет compare.json до того, как из него сделают страницу.
 
-Запуск:  python3 scripts/validate_compare.py compare.json <папка с ответами mpdata>
+Запуск:  python3 scripts/validate_compare.py compare.json <папка с ответами MPData>
 
 Только стандартная библиотека. Любая ОШИБКА даёт код выхода 1, предупреждения проверку не валят.
 Каждое сообщение называет поле и что в нём исправить.
 
 Ограничения и есть суть навыка. Шесть товаров — это уже каталог, а не выбор. Цифра, которой нет в
-ответе mpdata, — догадка. Цена без времени чтения устарела сразу. Цена «от» относится к другому
+ответе MPData, — догадка. Цена без времени чтения устарела сразу. Цена «от» относится к другому
 размеру. Поля с одинаковым названием на Ozon и Wildberries не всегда значат одно и то же.
 """
 import json
@@ -179,7 +179,7 @@ class Checker:
             if key is None:
                 self.error(f"{where}.url: страница товара на ozon.ru или wildberries.ru, которую прочитали")
             elif self.answers.fields(s["kind"], key) is None:
-                self.error(f"{where}: сохранённого ответа mpdata о товаре {key[1]} на {key[0]} нет. Прочитайте его или уберите источник")
+                self.error(f"{where}: сохранённого ответа MPData о товаре {key[1]} на {key[0]} нет. Прочитайте его или уберите источник")
 
     def cite(self, where, sid, pid, kinds=KINDS):
         """Возвращает источник, если он подходит этому товару, иначе записывает ошибку и возвращает None."""
@@ -230,16 +230,16 @@ class Checker:
         read = [self.answers.fields(kind, self.key_of[product["id"]]) for kind in PRICE_KINDS]
         read = [row for row in read if row]
         if not read:
-            return self.error(f"{where}: сохранённого ответа mpdata об этом товаре нет. Прочитайте карточку")
+            return self.error(f"{where}: сохранённого ответа MPData об этом товаре нет. Прочитайте карточку")
         said = " ".join(str(v) for row in read for v in [row["title"], row.get("label"), *(row.get("characteristics") or {}).values()])
         if strange := [shown for n, _, shown in numbers(text(product.get("name"))) if n not in {m for m, _, _ in numbers(said)}]:
             self.error(f"{where}.name: чисел {', '.join(strange)} нет в карточке")
         sellers = {(row.get("seller") or {}).get("name") for row in read}
         if product.get("seller") and product["seller"] not in sellers:
-            self.error(f"{where}.seller: в ответе mpdata другой продавец: {', '.join(filter(None, sellers)) or 'не указан'}")
+            self.error(f"{where}.seller: в ответе MPData другой продавец: {', '.join(filter(None, sellers)) or 'не указан'}")
 
     def check_photo(self, where, pid):
-        """Адрес фото берётся прямо из ответа mpdata. Без фото страница получится, но товар на ней не узнать."""
+        """Адрес фото берётся прямо из ответа MPData. Без фото страница получится, но товар на ней не узнать."""
         url = self.answers.image_url(self.key_of[pid])
         if url is None:
             self.warnings.append(f"{where}: в ответе нет фото. Прочитайте карточку с include: [\"image_urls\"]")
@@ -261,7 +261,7 @@ class Checker:
             if not isinstance(cited, list) or not cited or len(set(cited)) < len(cited):
                 self.error(f"{where}.reviews: id отзывов, где об этом сказано, без повторов. Сколько их и из скольких, страница напишет сама")
             elif unread := [r for r in cited if r not in read]:
-                self.error(f"{where}.reviews: отзывов {', '.join(map(str, unread))} нет в ответе mpdata")
+                self.error(f"{where}.reviews: отзывов {', '.join(map(str, unread))} нет в ответе MPData")
         elif source and source["kind"] != "user" and not self.raws(source, point.get("field")):
             self.error(f"{where}.field: поля «{point.get('field')}» в ответе нет")
 
@@ -297,14 +297,14 @@ class Checker:
             said = (price.get(field) or None) if field == "from" else price.get(field)
             if said != value:
                 shown = json.dumps(value, ensure_ascii=False)
-                self.error(f"{where}.{field}: на странице {json.dumps(said, ensure_ascii=False)}, в ответе mpdata {shown}")
+                self.error(f"{where}.{field}: на странице {json.dumps(said, ensure_ascii=False)}, в ответе MPData {shown}")
         if FETCHED_RE.match(fetched_at) and self.today:
             read_on = datetime.fromisoformat(fetched_at[:19]).date()
             if abs(self.today - read_on) > MAX_PRICE_AGE:
                 self.error(f"{where}.as_of: цена прочитана {read_on}, а сегодня {self.today}. Прочитайте её заново")
         said = [row.get("label"), row.get("cheapest_variant_value"), row.get("min_quantity"), row.get("title")]
         if strange := KnownNumbers().missing_in(text(price.get("note")), filter(None, said)):
-            self.error(f"{where}.note: чисел {', '.join(strange)} нет в ответе mpdata")
+            self.error(f"{where}.note: чисел {', '.join(strange)} нет в ответе MPData")
 
     def check_rows(self):
         rows = self.items(self.doc, "rows", 20)
@@ -359,7 +359,7 @@ class Checker:
         if is_delivery_day(cell):
             return self.check_delivery_day(where, cell, source)
         if not matches(v, raws, cell["field"], unit):
-            self.error(f"{where}.v: на странице {json.dumps(v, ensure_ascii=False)} {unit}, в ответе mpdata {json.dumps(raws, ensure_ascii=False)}. Возьмите значение оттуда")
+            self.error(f"{where}.v: на странице {json.dumps(v, ensure_ascii=False)} {unit}, в ответе MPData {json.dumps(raws, ensure_ascii=False)}. Возьмите значение оттуда")
         return None
 
     def check_delivery_day(self, where, cell, source):
@@ -368,7 +368,7 @@ class Checker:
         if expected is None:
             self.error(f"{where}.v: срока первого способа доставки в ответе нет. Поставьте null и причину в note")
         elif cell["v"] != expected.isoformat():
-            self.error(f"{where}.v: срок доставки пишите датой, по ответу mpdata и московскому времени это {expected}")
+            self.error(f"{where}.v: срок доставки пишите датой, по ответу MPData и московскому времени это {expected}")
 
     def check_per_unit(self, where, cell, source, raws):
         """Цена за штуку или 100 г: цена товара делится на количество из карточки."""
@@ -637,12 +637,12 @@ def main(path, answers_dir):
     if checker.errors:
         print(f"Ошибок: {len(checker.errors)}. Исправьте compare.json и запустите проверку снова.")
         return 1
-    print(f"Цифры сошлись с ответами mpdata: товаров {len(checker.products)}, строк {len(checker.rows)}, источников {len(checker.sources)}.")
+    print(f"Цифры сошлись с ответами MPData: товаров {len(checker.products)}, строк {len(checker.rows)}, источников {len(checker.sources)}.")
     return 0
 
 
 if __name__ == "__main__":
     if len(sys.argv) != 3:
-        print("Запуск: python3 scripts/validate_compare.py compare.json <папка с ответами mpdata>")
+        print("Запуск: python3 scripts/validate_compare.py compare.json <папка с ответами MPData>")
         raise SystemExit(2)
     raise SystemExit(main(*sys.argv[1:]))

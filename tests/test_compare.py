@@ -24,7 +24,7 @@ PICTURE = b"\xff\xd8\xff\xe0"
 
 
 class CompareTest(unittest.TestCase):
-    """Каждый тест портит или меняет пример и его ответы mpdata."""
+    """Каждый тест портит или меняет пример и его ответы MPData."""
 
     def setUp(self):
         patched = mock.patch.object(photos, "download", return_value=PICTURE)
@@ -176,9 +176,9 @@ class CompareTest(unittest.TestCase):
     # S2: цены сверяются с ответом по полям.
     def test_swapped_or_foreign_prices_are_rejected(self):
         for change, expected in (({"amount": 5325, "card_amount": 5490}, "цена по карте выше"),
-                                 ({"amount": 5325}, "amount: на странице 5325, в ответе mpdata 5490"),
+                                 ({"amount": 5325}, "amount: на странице 5325, в ответе MPData 5490"),
                                  ({"card_for": "partner_banks"}, "card_for: на wb это wb_wallet"),
-                                 ({"delivery_fee": None}, "delivery_fee: на странице null, в ответе mpdata 0"),
+                                 ({"delivery_fee": None}, "delivery_fee: на странице null, в ответе MPData 0"),
                                  ({"as_of": "2026-12-28T11:00:00Z"}, "as_of: на странице")):
             self.setUp()
             self.wb["price"].update(change)
@@ -193,7 +193,7 @@ class CompareTest(unittest.TestCase):
                 "special_price": 5713, "special_price_for": "wb_wallet", "delivery": [{"hours": 31, "fee": 0}]}
         self.wb_card.update(price_is_from=True, variants=[size])
         self.wb["price"].update(variant="45", note="размер 45", amount=5490)
-        self.assert_rejected("в ответе mpdata 5890")
+        self.assert_rejected("в ответе MPData 5890")
 
     def test_from_price_cannot_be_cheapest(self):
         self.wb_card.update(price_is_from=True, cheapest_variant_value="45")
@@ -226,7 +226,7 @@ class CompareTest(unittest.TestCase):
         complaint["text"] = "Давят на очки: 999 из 1000 прочитанных"
         self.assert_rejected("чисел 999 нет")
         complaint.update(text="Давят на очки", reviews=["r_9900000101_0", "r_made_up"])
-        self.assert_rejected("отзывов r_made_up нет в ответе mpdata")
+        self.assert_rejected("отзывов r_made_up нет в ответе MPData")
 
     def test_review_count_uses_family_name(self):
         self.assertIn("1 240", self.shown())
@@ -236,7 +236,7 @@ class CompareTest(unittest.TestCase):
     # Нет источника — нет цифры.
     def test_value_must_match_saved_answer(self):
         weight = self.rows["weight"]["values"]["tishina"]
-        for change, expected in (({"v": 190}, "в ответе mpdata [\"290\"]"), ({"source": None}, "Нет источника — нет цифры"),
+        for change, expected in (({"v": 190}, "в ответе MPData [\"290\"]"), ({"source": None}, "Нет источника — нет цифры"),
                                  ({"field": "characteristics.Масса"}, "в ответе нет"), ({"source": "nord-wb-card"}, "страница другого товара")):
             with self.subTest(change):
                 original = dict(weight)
@@ -254,7 +254,7 @@ class CompareTest(unittest.TestCase):
 
     def test_source_without_saved_answer_is_rejected(self):
         del self.answers["wb-card"]
-        self.assert_rejected("сохранённого ответа mpdata о товаре 9900000202 на wb нет")
+        self.assert_rejected("сохранённого ответа MPData о товаре 9900000202 на wb нет")
 
     def test_invented_number_in_text_is_rejected(self):
         for change in (lambda: self.verdict.update(why="Служат 8 лет."), lambda: self.verdict.update(headline="Дешевле на 30%"),
@@ -305,7 +305,7 @@ class CompareTest(unittest.TestCase):
         self.wb["cons"][0]["instead"] = "У Северина гул тише на 7 дБ"
         self.assert_rejected("products[1].cons[0].instead: чисел 7 нет")
 
-    # Фото: из ответа mpdata, только с адресов площадок, вшито в файл.
+    # Фото: из ответа MPData, только с адресов площадок, вшито в файл.
     def test_photos_come_from_answers_and_are_embedded(self):
         self.shown()
         html = self.page.read_text(encoding="utf-8")
@@ -339,7 +339,7 @@ class CompareTest(unittest.TestCase):
         day = self.rows["delivery"]["values"]["nord-wb"]
         for wrong in ("2026-12-30", "Через 31 час", "29 декабря", 31):
             day["v"] = wrong
-            self.assert_rejected("rows[6].values.nord-wb.v: срок доставки пишите датой, по ответу mpdata и московскому времени это 2026-12-29")
+            self.assert_rejected("rows[6].values.nord-wb.v: срок доставки пишите датой, по ответу MPData и московскому времени это 2026-12-29")
         # 12:10 в Москве плюс 36 часов — уже следующие сутки, а по UTC ещё нет.
         self.wb_card["delivery"][0]["hours"] = 36
         day["v"] = "2026-12-29"

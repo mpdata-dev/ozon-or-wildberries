@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять именно вам.",
   "author": {
-    "name": "mpdata",
+    "name": "MPData",
     "url": "https://mpdata.dev"
   },
   "homepage": "https://github.com/mpdata-dev/ozon-or-wildberries",

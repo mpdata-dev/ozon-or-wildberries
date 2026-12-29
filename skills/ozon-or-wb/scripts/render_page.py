@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Делает из compare.json одну страницу HTML. Сначала проверяет данные: с ошибкой страницы не будет.
 
-Запуск:  python3 scripts/render_page.py compare.json compare.html <папка с ответами mpdata>
+Запуск:  python3 scripts/render_page.py compare.json compare.html <папка с ответами MPData>
 
 Только стандартная библиотека. Страница собирается готовым HTML, потому что просмотр файла на
 телефоне скрипты не запускает. Весь текст проходит через typo(), там же он экранируется.
@@ -438,7 +438,7 @@ class Page:
             parts.append(tag("p", typo("Не удалось прочитать. " + " ".join(map(sentence, missing)))))
         written = date.fromisoformat(self.doc["date"])
         parts += [tag("p", typo(f"Сравнили {day(written)} {written.year} года. Цены и доставка для Москвы, время московское. Купоны, баллы и личные скидки не учтены.")),
-                  tag("p", "Данные даёт " + link(MPDATA, "mpdata") + typo(", это наш сервис: 1 000 кредитов в месяц бесплатно, без карты.")),
+                  tag("p", "Данные даёт " + link(MPDATA, "MPData") + typo(", это наш сервис: 1 000 кредитов в месяц бесплатно, без карты.")),
                   tag("p", link(REPO, "Сравнить свои товары"))]
         return tag("footer", "".join(parts), "foot")
 
@@ -517,6 +517,6 @@ def main(src, dst, answers_dir):
 
 if __name__ == "__main__":
     if len(sys.argv) != 4:
-        print("Запуск: python3 scripts/render_page.py compare.json compare.html <папка с ответами mpdata>")
+        print("Запуск: python3 scripts/render_page.py compare.json compare.html <папка с ответами MPData>")
         raise SystemExit(2)
     raise SystemExit(main(*sys.argv[1:]))

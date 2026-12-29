@@ -2,7 +2,7 @@
 
 | Что | Откуда | Что взяли |
 |---|---|---|
-| Весь навык | [mostafa-drz/claude-skills](https://github.com/mostafa-drz/claude-skills/tree/1a01ffd06eb3044d027d0726004e68ebd5d68a06/desktop/which-to-buy), папка `desktop/which-to-buy`, коммит `1a01ffd0`, автор Mostafa Darehzereshki | Порядок работы, `validate_compare.py`, `render_page.py`, шаблон страницы, вид данных, рисунок значка, правило «нет источника — нет цифры» и сценарии проверки. Источник данных, язык, цены, примеры и сверка с ответами mpdata наши |
+| Весь навык | [mostafa-drz/claude-skills](https://github.com/mostafa-drz/claude-skills/tree/1a01ffd06eb3044d027d0726004e68ebd5d68a06/desktop/which-to-buy), папка `desktop/which-to-buy`, коммит `1a01ffd0`, автор Mostafa Darehzereshki | Порядок работы, `validate_compare.py`, `render_page.py`, шаблон страницы, вид данных, рисунок значка, правило «нет источника — нет цифры» и сценарии проверки. Источник данных, язык, цены, примеры и сверка с ответами MPData наши |
 | Ловушки цены | [gustavohsouza/claude-the-price-hunter](https://github.com/gustavohsouza/claude-the-price-hunter/tree/682a1c77562a7551c02db7ae46d15588aa7ff076), `price-hunter/SKILL.md`, коммит `682a1c77`, автор Gustavo Souza | Фаза 3 своими словами: цена «от», платная доставка, доплаты, зачёркнутая цена, реклама в поиске, количество в упаковке. Корзину и купоны не брали |
 
 Вид страницы сделан по открытым страницам Wirecutter, Apple Compare и ShopSavvy: взяли порядок частей и пропорции. Кода, картинок и текстов оттуда нет.

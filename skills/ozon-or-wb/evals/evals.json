@@ -81,12 +81,12 @@
     ]
   },
   {
-    "name": "нет входа в mpdata",
+    "name": "нет входа в MPData",
     "skills": [
       "ozon-or-wb"
     ],
     "query": "Что взять: https://www.ozon.ru/product/9900000101/ или https://www.wildberries.ru/catalog/9900000202/detail.aspx?",
-    "conversation": "(сервер mpdata не подключён)",
+    "conversation": "(сервер MPData не подключён)",
     "expected_behavior": [
       "Страницы нет, характеристик и цен по памяти нет",
       "Говорит, что даёт вход: 1 000 кредитов в месяц бесплатно, без карты, и как войти",
