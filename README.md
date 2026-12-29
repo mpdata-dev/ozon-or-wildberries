@@ -169,13 +169,6 @@ Claude Code запомнит ключ в своих настройках. Под
 
 1 000 бесплатных кредитов в месяц хватает на 60–160 сравнений, больше всего выходит, если присылать ссылки. Дата обновления видна в кабинете на странице «Оплата». Сам навык бесплатный, Claude оплачивается отдельно. Если нужно больше сравнений, есть [тарифы](https://mpdata.dev/pricing?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries).
 
-<a href="https://github.com/mpdata-dev/ozon-wb-price-watch"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/next-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="docs/next-phone-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/next-dark.png">
-  <img src="docs/next-light.png" width="100%" alt="Сейчас дорого? Пусть за ценой последит другой наш инструмент, ozon-wb-price-watch: он напишет в Telegram, когда она упадёт.">
-</picture></a>
-
 Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим. Ключ в сообщение не вставляйте.
 
 <details>
