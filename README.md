@@ -100,7 +100,7 @@
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/step-1-dark.png"><img src="docs/step-1-light.png" width="40" align="absmiddle" alt="1."></picture> Поставьте навык
 
-Нужны [Claude Code](https://code.claude.com/docs/en/setup) 2.1.275 или новее и Python 3.9 или новее.
+Нужны [Claude Code](https://code.claude.com/docs/en/setup) 2.1.275 или новее и Python 3.9 или новее. Сам навык бесплатный, Claude оплачивается отдельно.
 
 ```bash
 claude plugin install ozon-or-wildberries --marketplace mpdata-dev/ozon-or-wildberries
@@ -112,7 +112,7 @@ claude plugin install ozon-or-wildberries --marketplace mpdata-dev/ozon-or-wildb
 
 Наберите `/mcp`, выберите `mpdata`, нажмите «Authenticate». Откроется кабинет: войдите и нажмите «Разрешить».
 
-Данные даёт наш сервис [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). 1 000 кредитов в месяц бесплатно, без карты.
+Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Есть бесплатный тариф, без карты.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/step-3-dark.png"><img src="docs/step-3-light.png" width="40" align="absmiddle" alt="3."></picture> Спросите, что взять
 
@@ -137,7 +137,7 @@ claude plugin install ozon-or-wildberries@ozon-or-wildberries
 <details>
 <summary><b>Подключить по ключу</b></summary>
 
-Возьмите ключ [в кабинете MPData](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
+Возьмите ключ [в кабинете](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
 
 ```bash
 read -rs MPDATA_API_KEY
@@ -150,19 +150,6 @@ claude mcp add --scope user --transport http mpdata https://api.mpdata.dev/mcp -
 Claude Code запомнит ключ в своих настройках. Подключение заработает в новом разговоре. В чат ключ не присылайте.
 
 </details>
-
-## Сколько бесплатно
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/line-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="docs/line-phone-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/line-dark.png">
-  <img src="docs/line-light.png" width="100%" alt="">
-</picture>
-
-1 000 кредитов в месяц бесплатно, без карты. Дата обновления указана в кабинете на странице [«Оплата»](https://app.mpdata.dev/billing). Сам навык бесплатный, Claude оплачивается отдельно. Если нужно больше сравнений, есть [тарифы](https://mpdata.dev/pricing/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries).
-
-Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим. Ключ в сообщение не вставляйте.
 
 <details>
 <summary><b>Настройки и удаление</b></summary>
@@ -179,18 +166,18 @@ Claude Code запомнит ключ в своих настройках. Под
 <summary><b>Как устроен и как проверить</b></summary>
 
 ```
-вопрос → товары, пожелания, карты → MPData: карточки, цены, отзывы → строки → совет
+вопрос → товары, пожелания, карты → карточки, цены, отзывы товаров → строки → совет
                                                                                 │
 страница ← render_page.py ← validate_compare.py ← данные сравнения в JSON ←─────┘
                                     ↑
-              ответы MPData, их сохранил hooks/save_answer.py
+              ответы площадок, их сохранил hooks/save_answer.py
 ```
 
 ```
 skills/ozon-or-wb/
 ├── SKILL.md                      порядок работы и настройки
 ├── references/research.md        что читать, ловушки цены, строки, как выбирать
-├── scripts/validate_compare.py   сверяет данные с ответами MPData
+├── scripts/validate_compare.py   сверяет данные с ответами площадок
 ├── scripts/answers.py            читает сохранённые ответы
 ├── scripts/comparison.py         цены и победители строк
 ├── scripts/photos.py             скачивает фото с адресов Ozon и WB
@@ -198,11 +185,11 @@ skills/ozon-or-wb/
 ├── assets/                       шаблон, вид страницы page.css, шрифты и их лицензии
 ├── examples/naushniki.html       готовая страница
 └── evals/                        сценарии проверки и пример данных
-hooks/                            сохраняет ответы MPData на вашем компьютере
+hooks/                            сохраняет ответы площадок на вашем компьютере
 tests/                            тесты и учебный сервер
 ```
 
-Попробовать без кредитов, из папки репозитория:
+Местный пример без API: учебный сервер отдаёт записанные выдуманные товары, а не живые цены и отзывы. Ключ не нужен. Из папки репозитория:
 
 ```bash
 python3 tests/training_server.py 18715 &
@@ -212,6 +199,8 @@ MPDATA_BASE_URL=http://127.0.0.1:18715 claude --plugin-dir .
 И спросить: «Что взять: Северин Тишина 2 или Норд Лайт Про? Ношу очки». Страница соберётся без фото. Тесты: `python3 -m unittest discover -s tests`.
 
 </details>
+
+Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим. Ключ в сообщение не вставляйте.
 
 *Compare 2–5 products from Ozon and Wildberries on one page and get one pick. A Claude skill on live marketplace data.*
 

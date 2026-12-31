@@ -438,7 +438,7 @@ class Page:
             parts.append(tag("p", typo("Не удалось прочитать. " + " ".join(map(sentence, missing)))))
         written = date.fromisoformat(self.doc["date"])
         parts += [tag("p", typo(f"Сравнили {day(written)} {written.year} года. Цены и доставка для Москвы, время московское. Купоны, баллы и личные скидки не учтены.")),
-                  tag("p", "Данные даёт " + link(MPDATA, "MPData") + typo(", это наш сервис: 1 000 кредитов в месяц бесплатно, без карты.")),
+                  tag("p", "Данные: " + link(MPDATA, "MPData")),
                   tag("p", link(REPO, "Сравнить свои товары"))]
         return tag("footer", "".join(parts), "foot")
 
