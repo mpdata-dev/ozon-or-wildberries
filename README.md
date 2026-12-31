@@ -112,7 +112,7 @@ claude plugin install ozon-or-wildberries --marketplace mpdata-dev/ozon-or-wildb
 
 Наберите `/mcp`, выберите `mpdata`, нажмите «Authenticate». Откроется кабинет: войдите и нажмите «Разрешить».
 
-Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries). Есть бесплатный тариф, без карты.
+Данные даёт [MPData](https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries). Есть бесплатный тариф, без карты.
 
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/step-3-dark.png"><img src="docs/step-3-light.png" width="40" align="absmiddle" alt="3."></picture> Спросите, что взять
 
@@ -137,7 +137,7 @@ claude plugin install ozon-or-wildberries@ozon-or-wildberries
 <details>
 <summary><b>Подключить по ключу</b></summary>
 
-Возьмите ключ [в кабинете](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
+Возьмите ключ [в кабинете](https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries), выполните первую команду, вставьте ключ и нажмите Enter. На экране ключ не появится. Потом выполните вторую. Команды для Mac и Linux:
 
 ```bash
 read -rs MPDATA_API_KEY
