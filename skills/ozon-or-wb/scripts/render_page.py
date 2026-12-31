@@ -33,7 +33,7 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 FONTS = {"Source Serif": "source-serif-4", "Golos": "golos", "Caveat": "caveat"}
 CARD_SHORT = {"partner_banks": "с картой", "wb_wallet": "с Кошельком"}
 REPO = "https://github.com/mpdata-dev/ozon-or-wildberries"
-MPDATA = "https://mpdata.dev/?utm_source=github&utm_medium=page&utm_content=ozon-or-wildberries"
+MPDATA = "https://mpdata.dev/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries"
 NBSP = "\u00a0"
 LOW_RATING = 3
 CLOSE_CALL = "По вашим пожеланиям поровну: возьмёте другой и не проиграете."
