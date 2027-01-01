@@ -1,7 +1,7 @@
 {
   "name": "ozon-or-wildberries",
   "displayName": "Что взять: Ozon или WB",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Сравнивает 2–5 товаров с Ozon и Wildberries на одной странице и советует, что взять",
   "author": {
     "name": "MPData",
