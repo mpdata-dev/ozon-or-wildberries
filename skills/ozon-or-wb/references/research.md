@@ -6,13 +6,13 @@
 
 Инструменты сервера `mpdata`, у каждого обязателен `marketplace`: `ozon` или `wb`. Независимые вызовы делай сразу вместе.
 
-| Шаг | Вызов | Кредитов |
-|---|---|---|
-| Найти по названию | `search_products` с `query`, по одному на площадку, без `limit` и `sort` | обычно 1 |
-| Прочитать товары | `get_products`, до 5 артикулов площадки одним вызовом, `include: ["image_urls"]` для фото | Ozon 2 за товар, WB 1 |
-| Цена нужного размера или цвета | `get_variants`, если в карточке её нет | Ozon 3, WB 1 |
-| Отзывы | `get_reviews` на каждый товар: `max_rating` 3, `with_text` true | Ozon 1 за 20 отзывов (с `with_text` пропущенные без слов тоже считаются), WB 1 за 50 |
-| Карточка Ozon закрыта (`age_restricted`) | `get_prices` | 1 за товар |
+| Шаг | Вызов |
+|---|---|
+| Найти по названию | `search_products` с `query`, по одному на площадку, без `limit` и `sort` |
+| Прочитать товары | `get_products`, до 5 артикулов площадки одним вызовом, `include: ["image_urls"]` для фото |
+| Цена нужного размера или цвета | `get_variants`, если в карточке её нет |
+| Отзывы | `get_reviews` на каждый товар: `max_rating` 3, `with_text` true |
+| Карточка Ozon закрыта (`age_restricted`) | `get_prices` |
 
 Из выдачи поиска бери только артикулы. Для страницы цену читай в карточке: в поиске Ozon нет цены для всех, а в поиске WB стоит цена самого дешёвого размера.
 
@@ -124,8 +124,8 @@
 
 | Что видишь | Что сказать и сделать |
 |---|---|
-| Инструментов `mpdata` нет, сервер просит вход, 401 | «Данные даёт MPData. Есть бесплатный тариф, без карты. Наберите `/mcp`, выберите `mpdata`, нажмите „Authenticate“. Откроется кабинет: войдите и нажмите „Разрешить“. Потом напишите „продолжай“». Вне Claude Code: «подключите коннектор `https://api.mpdata.dev/mcp`». Был свой ключ — пусть проверит его или создаст новый: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries. В чат ключ не присылать |
-| `insufficient_credits`, 402 | Кредиты кончились. `credits_required` — сколько нужно, `credits_remaining` — сколько осталось. Не повторяй вызов: назови оба числа, предложи сравнить меньше товаров и скажи: «Дата обновления указана в кабинете на странице [„Оплата“](https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries)» |
+| Инструментов `mpdata` нет, сервер просит вход, 401 | «Данные даёт MPData. Есть бесплатный тариф, без карты. Наберите `/mcp`, выберите `mpdata`, нажмите „Authenticate“. Откроется кабинет: войдите и нажмите „Разрешить“. Потом напишите „продолжай“». Вне Claude Code: «подключите коннектор `https://api.mpdata.dev/mcp`». Был свой ключ — пусть проверит его или создаст новый: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries. В чат ключ не проси |
+| `insufficient_credits`, 402 | `credits_remaining` больше 0 — ещё одним вызовом прочитай столько товаров, на сколько его хватит; 0 — больше не вызывай. Покажи, что прочитал, и скажи про остальное: «Не хватает кредитов. [Докупить](https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries)» |
 | `rate_limited`, 429, или есть `retry_after_seconds` | Подожди столько секунд и повтори этот же вызов, не дольше 5 минут подряд. Не вышло — скажи, что сервис занят, и предложи повторить позже |
 | `not_found` | Назови ссылку и попроси проверить её и площадку. Осталось два товара или больше — сравни их, а этот впиши в `sources_missing` |
 | `not_read` | Повтори вызов с этими артикулами через `retry_after_seconds` |

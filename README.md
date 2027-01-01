@@ -147,7 +147,7 @@ read -rs MPDATA_API_KEY
 claude mcp add --scope user --transport http mpdata https://api.mpdata.dev/mcp --header "Authorization: Bearer $MPDATA_API_KEY"
 ```
 
-Claude Code запомнит ключ в своих настройках. Подключение заработает в новом разговоре. В чат ключ не присылайте.
+Claude Code запомнит ключ в своих настройках. Подключение заработает в новом разговоре.
 
 </details>
 
@@ -200,7 +200,7 @@ MPDATA_BASE_URL=http://127.0.0.1:18715 claude --plugin-dir .
 
 </details>
 
-Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим. Ключ в сообщение не вставляйте.
+Заметили ошибку? [Напишите нам](https://github.com/mpdata-dev/ozon-or-wildberries/issues), поправим.
 
 *Compare 2–5 products from Ozon and Wildberries on one page and get one pick. A Claude skill on live marketplace data.*
 
