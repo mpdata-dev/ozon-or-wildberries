@@ -125,7 +125,7 @@
 | Что видишь | Что сказать и сделать |
 |---|---|
 | Инструментов `mpdata` нет, сервер просит вход, 401 | «Данные даёт MPData. Есть бесплатный тариф, без карты. Наберите `/mcp`, выберите `mpdata`, нажмите „Authenticate“. Откроется кабинет: войдите и нажмите „Разрешить“. Потом напишите „продолжай“». Вне Claude Code: «подключите коннектор `https://api.mpdata.dev/mcp`». Был свой ключ — пусть проверит его или создаст новый: https://app.mpdata.dev/keys?new=1&utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries. В чат ключ не проси |
-| `insufficient_credits`, 402 | Не повторяй вызов. Скажи: «Кредиты закончились. [Докупить](https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries)» |
+| `insufficient_credits`, 402 | Не повторяй вызов. Скажи: «Не хватает кредитов. [Докупить](https://app.mpdata.dev/billing?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=ozon-or-wildberries)» |
 | `rate_limited`, 429, или есть `retry_after_seconds` | Подожди столько секунд и повтори этот же вызов, не дольше 5 минут подряд. Не вышло — скажи, что сервис занят, и предложи повторить позже |
 | `not_found` | Назови ссылку и попроси проверить её и площадку. Осталось два товара или больше — сравни их, а этот впиши в `sources_missing` |
 | `not_read` | Повтори вызов с этими артикулами через `retry_after_seconds` |
